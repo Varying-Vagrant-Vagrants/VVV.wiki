@@ -1,0 +1,27 @@
+There are two good methods of connecting to Vagrant, an SSH tunnel or a direct connection on port 3306.  These are the 2 main ways to connect to any WordPress database and I'll cover them here.  
+
+# SSH Tunnel
+For the purposes of this documentation, I will assume you are using a GUI such as [Sequel Pro](http://www.sequelpro.com/) (OS X), [HeidiSQL] (http://www.heidisql.com/) (Windows), or [MySQL Workbench] (http://dev.mysql.com/downloads/tools/workbench/) (cross-platform).  Here are the steps you will need to perform:
+
+1.  When setting up a new database connection, choose "SSH Tunnel"
+2.  For SSH host, use the domain you entered in your hosts file, by default "local.wordpress.dev".  Alternately, you could use the IP address of 192.168.50.4, but this will be an issue if you ever change the IP of your Vagrant, so I prefer to use the domain assigned.  
+3.  For SSH User, enter "vagrant"
+4.  For SSH Password, enter "vagrant"
+5.  For SSH Port, just leave it blank or as the default 
+6.  Now we are ready for the MySQL information.  For MySQL Host, enter 127.0.0.1 (note - localhost will not work as that specifies a socket connection).  
+7.  For MySQL Username (in Sequel Pro, this is just "Username"), use "root"
+8.  For MySQL Password, use "blank"
+9.  For Database and Port, leave these blank or as default
+
+This should be all you need to connect through an SSH Tunnel
+
+# Direct Connection
+The reason a direct connection option was created was to allow PHPStorm 6 to be able to connect to the Vagrant MySQL.  Carl Danley may be documenting this in the near future.  The direct connection is easier than the MySQL tunnel, but I often use the MySQL tunnel in production, so for me, I use the same method in Vagrant.  Here are the steps:
+
+1.  This is the "Standard" connection option in Sequel Pro - it is usually the default connection option when  a new connection is created.  
+2.  For Host, use local.wordpress.dev if this is what you used in your hosts file.  You can also use 192.168.50.4, but I prefer to use the domain name in case the IP changes.  
+3.  For Username, use "external"
+4.  For Password, use "external"
+5.  Database and Port should be left as blank or default.  
+
+That's it!  You should be able to connect to the MySQL database now.  
