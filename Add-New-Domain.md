@@ -1,5 +1,9 @@
 # Add a New Domain for WordPress Development
 
+## Your Files
+
+The files for your new domain should be located somewhere in `{vvv-dir}/www/` for them to be accessible via Nginx on the virtual machine. By default you'll see that directories for a stable WordPress installation&mdash; `{vvv-dir}/www/wordpress-default/` &mdash;and a trunk WordPRess installation&mdash; `{vvv-dir}/www/wordpress-trunk/` &mdash;are included. If you would like your own WordPress installation, you should mimic this.
+
 ## Nginx Configuration
 
 The included configuration for Nginx is located in `{vvv-dir}/config/nginx-config/` on your local machine. This directory includes a default configuration for Nginx itself, a common configuration for WordPress sites, and individual site configurations under the `{vvv-dir}/config/nginx-config/sites/` directory.
@@ -16,4 +20,8 @@ Follow these steps to configure Nginx to respond to your custom domain:
 At this point, if a database has been properly configured for WordPress, you can access the site via your browser. If a database has not yet been configured, continue on...
 
 ## Database Configuration
+
+### Setting up a new database for WordPress
+
+
 
