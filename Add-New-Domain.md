@@ -23,5 +23,14 @@ At this point, if a database has been properly configured for WordPress, you can
 
 ### Setting up a new database for WordPress
 
+If you want to start a WordPress installation from scratch on a custom domain, a fresh database will be needed so that you can go through the installation process.
 
+1. Copy the included `{vvv-dir}/database/init-custom.sql.sample` to `{vvv-dir}/database/init-custom.sql`. This is the file that will control the initial setup of your custom databases.
+1. Follow the example included with `init-custom.sql.sample` to configure the database name, username, and password that you want to use with your WordPress installation.
+1. Configure the WordPress `wp-config.php` file to use this new information.
+1. At the command line in the `{vvv-dir}` directory, type `vagrant provision`. This will cause the database import script to run, making your database accessible to WordPress.
+
+At this point, if you want to start a WordPress site from scratch, you can access the installer at the custom domain configured in the Nginx section.
+
+If you would like to import a database exported from a previous MAMP setup as an SQL file, see the next section.
 
