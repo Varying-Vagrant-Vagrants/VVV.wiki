@@ -34,3 +34,14 @@ At this point, if you want to start a WordPress site from scratch, you can acces
 
 If you would like to import a database exported from a previous MAMP setup as an SQL file, see the next section.
 
+### Setting up an existing database for WordPress
+
+If you want to setup a WordPress installation using a custom domain that uses an existing database that you have exported from MAMP or elsewhere, be sure to follow the above steps for a new database and then continue.
+
+1. Copy the SQL file containing your database from MAMP or other source to `{vvv-dir}/database/backups/new_database_name.sql`
+1. Verify that the name of the SQL file matches that of the new database. If your database is named `custom_database`, your SQL file should be named `custom_database.sql`. If these names do not match, it will not work.
+1. At the command line in the `{vvv-dir}` directory, type `vagrant provision`. This will cause the database import script to run, setting up any new databases and importing existing data.
+
+At this point, accessing the custom domain setup in Nginx will lead you to a WordPress site containing the data from your SQL export.
+
+
