@@ -21,7 +21,7 @@ If you want to always import the cert whenever the Vagrant is provisioned, you c
 ```BASH
 # Import the Charles CA Certificate, to allow SSL proxying 
 # through Charles so we can inspect network traffic
-mv /srv/config/charles-proxy-ssl-proxying-certificate.crt /usr/local/share/ca-certificates
+cp /srv/config/charles-proxy-ssl-proxying-certificate.crt /usr/local/share/ca-certificates
 update-ca-certificates
 ```
 
