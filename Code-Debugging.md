@@ -1,5 +1,3 @@
-# Code Debugging
-
 VVV ships with some powerful code debugging tools just a command away. Using these tools will make you a smarter, more powerful, and better informed developer.
 
 ## WordPress Debugging
