@@ -33,12 +33,12 @@ Hint: a convenient way to restart php5-fpm is to run `xdebug_on` or `xdebug_off`
 ### Prettier errors
 xDebug wraps PHP errors in an HTML table with some rather striking colors that are sure to get your attention. Oh, and a very useful stack trace.
 
-//TODO: image to be added
+![Image comparing the display of PHP errors and warnings with xdebug on and off](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/xdebug-errors-output.png)
 
 ### Prettier var_dumps
 Var_dump() is now formatted and syntax highlighted.
 
-//TODO: image to be added
+![Image comparing the display of var_dump() with xdebug on and off](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/xdebug-var-dump-output.png)
 
 ### Step-through, Remote Debugging
 xDebug also provides a powerful tool not available without it: remote debugging. Chiefly, this allows you to pause PHP execution and run through the stack one function at a time, inspect values, change variables, evaluate functions at a specific point during execution. Basically you see _precisely_ what your code is doing when it runs.
