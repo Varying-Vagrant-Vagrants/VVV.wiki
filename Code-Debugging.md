@@ -24,6 +24,8 @@ Did I say last resort? Clearly I meant it's the last resort if you don't know ab
 2. SSH into vagrant: `vagrant ssh`.
 3. Turn on xDebug: `xdebug_on`
 
+![Gif showing xdebug being turned on and off using the above steps.](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/turning-xdebug-on.gif)
+
 xDebug configuration will be added to your php.ini and php5-fpm will be restarted. You can modify your version of xdebug by editing `/config/php5-fpm-config/xdebug.ini` and restarting php5-fpm.
 
 Hint: a convenient way to restart php5-fpm is to run `xdebug_on` or `xdebug_off`. You can also run `sudo service php5-fpm restart`
