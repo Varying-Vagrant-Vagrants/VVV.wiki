@@ -46,7 +46,7 @@ xDebug also provides a powerful tool not available without it: remote debugging.
 #### Setting up remote debugging
 Once xDebug is turned on, the only thing needing further configuration is your client. Most IDE's will have support for remote debugging and there are some standalone clients. The xDebug Documentation has a [full list](http://xdebug.org/docs/remote)
 
-<iframe width="420" height="315" src="//www.youtube.com/embed/EsL6mAFEsvY" frameborder="0" allowfullscreen></iframe>
+**[View a screencast of setting up path mappings in PHPStorm](http://www.youtube.com/watch?v=EsL6mAFEsvY)**
 
 Our xDebug configuration is set to automatically start on every request and attempt to connect to a client on the default port 9000.
 
