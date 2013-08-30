@@ -89,7 +89,7 @@ Columns:
 * Self Cost: cost of this item, but not anything it calls
 * Total Cost: cost of this item, including what it calls
 
-// TODO: image
+![Screenshot of webgrind's cachegrid analysis](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/webgrind-example.png)
 
 #### Type of Item
 * Internal (PHP) function — blue
