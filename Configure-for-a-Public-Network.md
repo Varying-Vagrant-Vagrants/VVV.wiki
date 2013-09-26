@@ -1,5 +1,3 @@
-# How to configure Vagrant for Public Network
-
 I'm going to be brief and will just share the configurations that work for me as well as some other helpful hints.
 
 ## Configuration
