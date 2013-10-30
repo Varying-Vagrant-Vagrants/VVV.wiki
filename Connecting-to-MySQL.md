@@ -10,7 +10,7 @@ For the purposes of this documentation, I will assume you are using a GUI such a
 5.  For SSH Port, just leave it blank or as the default 
 6.  Now we are ready for the MySQL information.  For MySQL Host, enter 127.0.0.1 (note - localhost will not work as that specifies a socket connection).  
 7.  For MySQL Username (in Sequel Pro, this is just "Username"), use "root"
-8.  For MySQL Password, use "blank"
+8.  For MySQL Password, use "root"
 9.  For Database and Port, leave these blank or as default
 
 This should be all you need to connect through an SSH Tunnel
