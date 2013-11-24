@@ -10,7 +10,7 @@ You do not have to use all three elements, but you very often will.
 
 # The setup script
 
-The setup script is at the heart of VVV's auto-site setup system. VVV will find and run any script called `vvv-init.sh` within the `www` directory, as long as it's no deeper than 5 folders deep. You can have anything in this script, allowing you to have your site setup in any way. If you don't like bashscripts, you can have your `vvv-init.sh` simply call a Ruby or PHP script, or whatever you feel more comfortable with.
+The setup script is at the heart of VVV's auto site setup system. VVV will find and run any script called `vvv-init.sh` within the `www` directory, as long as it's no deeper than 5 folders deep. You can have anything in this script, allowing you to have your site setup in any way. If you don't like bashscripts, you can have your `vvv-init.sh` simply call a Ruby or PHP script, or whatever you feel more comfortable with.
 
 Note that you can have your `vvv-init.sh` create the Nginx configuration required for the next step, allowing you to have this dynamically created to, for example, read domains for the `server_name` from the database or extrapolate it from a folder name.
 
@@ -89,7 +89,7 @@ server {
 
 This feature relies on you having the [Vagrant Hosts Updater plugin](https://github.com/cogitatio/vagrant-hostsupdater) installed. It is not essential.
 
-Very often, development sites do not use domains which are backed up by real DNS, e.g. VVV's [local.wordpress.dev](http://local.wordpress.dev/). Commonly this is achieved by editing your `/etc/hosts` file both on your host (real) machine and the Vagrant virtual machine. VVV's auto-site setup has a method to automate this for you.
+Very often, development sites do not use domains which are backed up by real DNS, e.g. VVV's [local.wordpress.dev](http://local.wordpress.dev/). Commonly this is achieved by editing your `/etc/hosts` file both on your host (real) machine and the Vagrant virtual machine. VVV's auto site setup has a method to automate this for you.
 
 VVV will find and run any script called `vvv-hosts` within the `www` directory, as long as it's no deeper than 5 folders deep. The file should contain space separated domains which are used for the site. You can add line comments by prefixing a `#`, as in bashscripts. Note that wildcards do not work in `vvv-hosts`. Here's an example file:
 
@@ -101,7 +101,7 @@ stuff.example.dev
 things.example.dev
 ```
 
-# Examples of VVV auto-site setups
+# Examples of VVV auto site setups
 
 * [Demo using WP CLI](https://github.com/simonwheatley/vvv-demo-1)
 * [Demo using Composer](https://github.com/simonwheatley/vvv-demo-2)
