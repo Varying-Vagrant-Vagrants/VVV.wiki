@@ -7,3 +7,4 @@ This space is reserved for all the crazy cool stuff that should be documented as
 * [[Add New Domain]] explains how to add a custom domain and database to your Varying Vagrant Vagrants setup so that you can work with additional WordPress setups.
 * [[Connecting to MySQL]] explains how to connect to VVV's MySQL connection using software on your local machine.
 * [[Code Debugging]] explains how to set up xDebug in VVV to enable remote debugging, prettier var_dump() and PHP errors, and PHP Profiling
+* [[Proxying network traffic for inspection]] explains how you can view the traffic flowing between your VVV and the browser, and between VVV and the internet.
