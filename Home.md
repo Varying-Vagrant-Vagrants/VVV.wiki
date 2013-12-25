@@ -11,3 +11,4 @@ This space is reserved for all the crazy cool stuff that should be documented as
 * [Connect to Your Vagrant Virtual Machine with PuTTY](https://github.com/10up/varying-vagrant-vagrants/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY) (for Windows users)
 * [[Connecting to MySQL]] explains how to connect to VVV's MySQL connection using software on your local machine.
 * [[Proxying network traffic for inspection]] explains how you can view the traffic flowing between your VVV and the browser, and between VVV and the internet.
+* [Connect to MySQL in Vagrant with Sequel Pro](https://coderwall.com/p/yzwqvg)
