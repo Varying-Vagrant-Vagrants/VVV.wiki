@@ -2,7 +2,7 @@
 
 ## Your Files
 
-The files for your new domain should be located somewhere in `{vvv-dir}/www/` for them to be accessible via Nginx on the virtual machine. By default you'll see that directories for a stable WordPress installation&mdash; `{vvv-dir}/www/wordpress-default/` &mdash;and a trunk WordPRess installation&mdash; `{vvv-dir}/www/wordpress-trunk/` &mdash;are included. If you would like your own WordPress installation, you should mimic this.
+The files for your new domain should be located somewhere in `{vvv-dir}/www/` for them to be accessible via Nginx on the virtual machine. By default you'll see that directories for a stable WordPress installation&mdash; `{vvv-dir}/www/wordpress-default/` &mdash;and a trunk WordPress installation&mdash; `{vvv-dir}/www/wordpress-trunk/` &mdash;are included. If you would like your own WordPress installation, you should mimic this.
 
 ## Nginx Configuration
 
