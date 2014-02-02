@@ -36,9 +36,9 @@ then
 	# Change into the `htdocs` folder we've checked SVN out into
 	cd htdocs
 	# Use WP CLI to create a `wp-config.php` file
-	wp core config --dbname="wordpress_trunk_auto" --dbuser=wp --dbpass=wp --dbhost="localhost"
+	wp core config --dbname="wordpress_trunk_auto" --dbuser=wp --dbpass=wp --dbhost="localhost" --allow-root
 	# Use WP CLI to install WordPress
-	wp core install --url=wordpress-trunk-auto.dev --title="WordPress Trunk Auto" --admin_user=admin --admin_password=password --admin_email=demo@example.com
+	wp core install --url=wordpress-trunk-auto.dev --title="WordPress Trunk Auto" --admin_user=admin --admin_password=password --admin_email=demo@example.com --allow-root
 	# Change folder to the parent folder of `htdocs`
 	cd ..
 else
