@@ -24,7 +24,7 @@ Did I say last resort? Clearly I meant it's the last resort if you don't know ab
 2. SSH into vagrant: `vagrant ssh`.
 3. Turn on xDebug: `xdebug_on`
 
-![Gif showing xdebug being turned on and off using the above steps.](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/turning-xdebug-on.gif)
+![Gif showing xdebug being turned on and off using the above steps.](https://raw.github.com/wiki/varying-vagrant-vagrants/vvv/media/turning-xdebug-on.gif)
 
 xDebug configuration will be added to your php.ini and php5-fpm will be restarted. You can modify your version of xdebug by editing `/config/php5-fpm-config/xdebug.ini` and restarting php5-fpm.
 
@@ -33,12 +33,12 @@ Hint: a convenient way to restart php5-fpm is to run `xdebug_on` or `xdebug_off`
 ### Prettier errors
 xDebug wraps PHP errors in an HTML table with some rather striking colors that are sure to get your attention. Oh, and a very useful stack trace.
 
-![Image comparing the display of PHP errors and warnings with xdebug on and off](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/xdebug-errors-output.png)
+![Image comparing the display of PHP errors and warnings with xdebug on and off](https://raw.github.com/wiki/varying-vagrant-vagrants/vvv/media/xdebug-errors-output.png)
 
 ### Prettier var_dumps
 Var_dump() is now formatted and syntax highlighted.
 
-![Image comparing the display of var_dump() with xdebug on and off](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/xdebug-var-dump-output.png)
+![Image comparing the display of var_dump() with xdebug on and off](https://raw.github.com/wiki/varying-vagrant-vagrants/vvv/media/xdebug-var-dump-output.png)
 
 ### Step-through, Remote Debugging
 xDebug also provides a powerful tool not available without it: remote debugging. Chiefly, this allows you to pause PHP execution and run through the stack one function at a time, inspect values, change variables, evaluate functions at a specific point during execution. Basically you see _precisely_ what your code is doing when it runs.
@@ -89,7 +89,7 @@ Columns:
 * Self Cost: cost of this item, but not anything it calls
 * Total Cost: cost of this item, including what it calls
 
-![Screenshot of webgrind's cachegrid analysis](https://raw.github.com/wiki/10up/varying-vagrant-vagrants/media/webgrind-example.png)
+![Screenshot of webgrind's cachegrid analysis](https://raw.github.com/wiki/varying-vagrant-vagrants/vvv/media/webgrind-example.png)
 
 #### Type of Item
 * Internal (PHP) function — blue
