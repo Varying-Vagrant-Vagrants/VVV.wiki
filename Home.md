@@ -12,3 +12,4 @@ This space is reserved for all the crazy cool stuff that should be documented as
 * [[Connecting to MySQL]] explains how to connect to VVV's MySQL connection using software on your local machine.
 * [[Proxying network traffic for inspection]] explains how you can view the traffic flowing between your VVV and the browser, and between VVV and the internet.
 * [Connect to MySQL in Vagrant with Sequel Pro](https://coderwall.com/p/yzwqvg)
+* [[Relaying Outbound Mail Through Gmail]] explains how you can send outbound e-mails through your Gmail account to increase reliability.
