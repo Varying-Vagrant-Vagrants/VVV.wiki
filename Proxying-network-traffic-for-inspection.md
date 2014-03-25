@@ -5,7 +5,7 @@ Sometimes you want to see exactly what HTTP traffic is going from your Vagrant t
 1. Work out what the LAN IP address of your host machine (not the Vagrant VM) is.
 2. Work out what the port for your proxy server is (in Charles, this is in *Settings > Proxy Settings*
 3. Define `WP_PROXY_HOST` in your `wp-config.php`, similar to: `define( 'WP_PROXY_HOST', '192.168.0.2' );`
-4. Define `WP_PROXY_HOST` in your `wp-config.php`, similar to: `define( 'WP_PROXY_PORT', '8888' );`
+4. Define `WP_PROXY_PORT` in your `wp-config.php`, similar to: `define( 'WP_PROXY_PORT', '8888' );`
 
 ## If you're looking to inspect SSL traffic
 
