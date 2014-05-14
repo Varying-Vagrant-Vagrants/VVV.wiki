@@ -109,3 +109,4 @@ things.example.dev
 * [X-Team's config driven WordPress](https://github.com/x-team/config-driven-wp) (see also [init-site.sh](https://github.com/x-team/config-driven-wp/blob/init-script/init-site.sh))
 * [CFTP's VVV Init](https://github.com/cftp/vvv-init/)
 * [Alison Barrett's VVV Site Wizard](https://github.com/aliso/vvv-site-wizard)
+* [WordPress Code Reference](https://github.com/keesiemeijer/wp-reference)
