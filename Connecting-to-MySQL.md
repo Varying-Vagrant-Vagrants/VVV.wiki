@@ -1,5 +1,7 @@
 There are two good methods of connecting to Vagrant, an SSH tunnel or a direct connection on port 3306.  These are the 2 main ways to connect to any WordPress database and I'll cover them here.  
 
+As an alternative you may also use phpmyadmin via [http://vvv.dev/database-admin/](http://vvv.dev/database-admin/).
+
 # SSH Tunnel
 For the purposes of this documentation, I will assume you are using a GUI such as [Sequel Pro](http://www.sequelpro.com/) (OS X), [HeidiSQL] (http://www.heidisql.com/) (Windows), or [MySQL Workbench] (http://dev.mysql.com/downloads/tools/workbench/) (cross-platform).  Here are the steps you will need to perform:
 
