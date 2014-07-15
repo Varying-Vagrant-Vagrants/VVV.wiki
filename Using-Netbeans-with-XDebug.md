@@ -7,8 +7,18 @@ For this tutorial I've used:
 * VVV 1.2
 * Netbeans 8.0
 
-### Setting up the environment
+### Setting up Vagrant
 1. Open terminal and inside your Vagrant directory, start vagrant using `vagrant up`
 2. Inside your Vagrant directory, ssh into the Vagrant machine  `vagrant ssh`
 3. Inside the Vagrant machine, turn on XDebug `xdebug_on`
-4.
+
+### Configuring Netbeans Project 
+
+1. Inside the "New Project" dialogue, choose "PHP Application with Existing Source"
+2. Inside the "New PHP Project with Existing Sources" dialogue:
+* ** Sources Folder: ** {VVV folder}/www/wordpress-develop
+ 
+
+### Debugging Wordpress Theme
+
+### Debugging PHPUnit tests
