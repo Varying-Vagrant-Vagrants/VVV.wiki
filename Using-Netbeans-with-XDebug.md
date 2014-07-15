@@ -4,3 +4,6 @@ For this tutorial I've used:
 * Vagrant 1.6.3
 * VVV 1.2
 * Netbeans 8.0
+
+### Step by step
+1. Open terminal and inside your Vagrant directory, start vagrant using `vagrant up`
