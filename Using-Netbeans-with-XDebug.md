@@ -7,8 +7,8 @@ For this tutorial I've used:
 * VVV 1.2
 * Netbeans 8.0
 
-### Step by step
+### Setting up the environment
 1. Open terminal and inside your Vagrant directory, start vagrant using `vagrant up`
 2. Inside your Vagrant directory, ssh into the Vagrant machine  `vagrant ssh`
 3. Inside the Vagrant machine, turn on XDebug `xdebug_on`
-4. 
+4.
