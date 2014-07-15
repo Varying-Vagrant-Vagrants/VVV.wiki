@@ -1,4 +1,4 @@
-Feel free to modify and add any relevant information :)
+This tutorial is an extension and it's based on this tutorial [here](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Code-Debugging). Feel free to modify and add any relevant information :)
 
 For this tutorial I've used:
 * Ubuntu 13.10 X86_64
@@ -9,5 +9,6 @@ For this tutorial I've used:
 
 ### Step by step
 1. Open terminal and inside your Vagrant directory, start vagrant using `vagrant up`
-2. Open the Vagrant machine SSH `vagrant ssh`
-3. 
+2. Inside your Vagrant directory, ssh into the Vagrant machine  `vagrant ssh`
+3. Inside the Vagrant machine, turn on XDebug `xdebug_on`
+4. 
