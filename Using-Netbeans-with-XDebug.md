@@ -16,13 +16,18 @@ For this tutorial I've used:
 
 1. Inside the "New Project" dialogue, choose "PHP Application with Existing Source"
 2. Inside the "New PHP Project with Existing Sources" dialogue:
-*    **Sources Folder:** {VVV folder}/www/wordpress-develop 
-*    **PHP Version:** 5.5
+    *    **Sources Folder:** {VVV folder}/www/wordpress-develop 
+    *    **PHP Version:** 5.5
 3. Inside the "Run Configuration" dialogue:
-*    **Run as:** Local Web Site (running on local web server)
-*    **Project URL:**
- 
+    *    **Run as:** Local Web Site (running on local web server)
+    *    **Project URL:** http://src.wordpress-develop.dev
+4. Click on Finish
 
-### Debugging Wordpress Theme
+5. Inside Tools > Options > PHP > Debugging Tab:
+    *    **Session ID:** VVVDEBUG
+    *    **Stop at First Line:** <unchecked>
+6. Click on OK
 
-### Debugging PHPUnit tests
+### Testing XDebug in a Wordpress Theme
+
+### Testing XDebug in PHPUnit test
