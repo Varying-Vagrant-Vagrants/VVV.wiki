@@ -22,7 +22,14 @@ For this tutorial I've used:
     *    **Run as:** Local Web Site (running on local web server)
     *    **Project URL:** http://src.wordpress-develop.dev
 4. Click on Finish
-
+5. Inside the Projects Tab, right click your project and click on Properties
+6. Select "Run Configuration" and click on Advanced
+7. Inside the "Advanced Web Configuration":
+    *    **Debug URL:** Do Not Open Web Browser
+    *    **Path Mapping:** 
+        *    **Server Path:** /srv/www/wordpress-develop
+        *    **Project Path:** {VVV folder}/www/wordpress-develop
+          
 5. Inside Tools > Options > PHP > Debugging Tab:
     *    **Session ID:** VVVDEBUG
     *    **Stop at First Line:** <unchecked>
