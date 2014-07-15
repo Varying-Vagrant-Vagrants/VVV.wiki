@@ -16,7 +16,11 @@ For this tutorial I've used:
 
 1. Inside the "New Project" dialogue, choose "PHP Application with Existing Source"
 2. Inside the "New PHP Project with Existing Sources" dialogue:
-* ** Sources Folder: ** {VVV folder}/www/wordpress-develop
+*    **Sources Folder:** {VVV folder}/www/wordpress-develop 
+*    **PHP Version:** 5.5
+3. Inside the "Run Configuration" dialogue:
+*    **Run as:** Local Web Site (running on local web server)
+*    **Project URL:**
  
 
 ### Debugging Wordpress Theme
