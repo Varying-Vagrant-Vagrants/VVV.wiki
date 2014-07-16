@@ -38,7 +38,7 @@ For this tutorial I've used:
 8. Click on OK          
 9. Inside Tools > Options > PHP > Debugging Tab:
     *    **Session ID:** VVVDEBUG
-    *    **Stop at First Line:** <unchecked>
+    *    **Stop at First Line:** **unchecked**
 ![PHP Debugging Tab](https://cloud.githubusercontent.com/assets/2679036/3595883/60c46e5e-0cbc-11e4-9d7f-3028dc512a14.png)
 10. Click on OK
 
