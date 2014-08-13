@@ -7,7 +7,7 @@ By default many receiving mail servers will reject messages sent from a VVV vhos
     > smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd  
     > smtp_sasl_security_options = noanonymous  
     > smtp_tls_CAfile = /etc/postfix/cacert.pem  
-    > smtp_use_tls = yes`
+    > smtp_use_tls = yes
     
 1. `sudo nano /etc/postfix/sasl_passwd` and add this line
     
