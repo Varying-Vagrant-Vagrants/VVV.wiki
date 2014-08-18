@@ -54,6 +54,7 @@ server {
     ssl_certificate    {vvv_path_to_folder}/ssl/example.com.cert;
     ssl_certificate_key    {vvv_path_to_folder}/ssl/example.com.key;
 }
+```
 
 ## Accept the certificate on your host machine
 
