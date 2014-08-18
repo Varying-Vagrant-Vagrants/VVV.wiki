@@ -61,6 +61,7 @@ server {
 
 1. Open the "Keychain Access" application, in Finder > Applications > Utilities
 2. Drag and drop the `cert` file into the application window
+3. Select "Always Trust" in the dialog box which appears
 
 You should see a certificate with the name `example.com`, under the "Certificates" category.
 
