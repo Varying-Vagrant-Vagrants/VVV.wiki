@@ -6,7 +6,7 @@ These instructions assume you are comfortable with:
 * Editing Nginx files
 * Using the command line in a VVV virtual machine
 
-## Generate a key and certificate
+## Step 1: Generate a key and certificate
 
 First generate the key, use the command below (replacing `example.com` with your development site domain):
 
@@ -20,7 +20,7 @@ Then create a certificate using that key, for that domain, using this command be
 openssl req -new -x509 -key example.com.key -out example.com.cert -days 3650 -subj /CN=example.com
 ```
 
-## Use the cert and key in your site config
+## Step 2: Use the cert and key in your site config
 
 In your auto-site setup folder, next to `vvv-nginx.conf`, create a directory called `ssl`. Copy the `key` and `cert` file into the `ssl` folder.
 
@@ -56,7 +56,7 @@ server {
 }
 ```
 
-## Accept the certificate on your host machine
+## Step 3: Accept the certificate on your host machine
 
 ### OS X Instructions
 
