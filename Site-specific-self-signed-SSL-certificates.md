@@ -66,6 +66,8 @@ server {
 
 You should see a certificate with the name `example.com`, under the "Certificates" category.
 
+You may need to restart your browser to see this change take effect.
+
 ### Windows Instructions
 
 ???
