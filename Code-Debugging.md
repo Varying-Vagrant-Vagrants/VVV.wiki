@@ -14,6 +14,8 @@ If this is new to you, it's suggested that you view your site now. If there are 
 
 In the WordPress.org plugin repository is the **Debug Bar** and **Debug Bar Extender**. The latter has some functions that allow you to more elegantly output variables to the debug bar. There are more plugins available for the debug bar to help diagnose specific issues: Cron, Rewrites, and Post Meta.
 
+If you are getting a blank screen, or maybe have PHP errors, you can view the PHP errors logs on your vagrant at `/srv/log/php_errors.log`. To do so connect to your vagrant using `vagrant ssh` and then view your logs using `sudo tail -f /srv/log/php_errors.log` 
+
 Finally, when you've just about given up hope, **Rubber Duck Debugging** is a last resort. Turn to the rubber duck you keep on your desk (you do keep a rubber ducky on your desk, right?) and explain the problem. By the end, you may have an answer.
 
 ## Meet xDebug
