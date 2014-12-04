@@ -110,3 +110,4 @@ things.example.dev
 * [CFTP's VVV Init](https://github.com/cftp/vvv-init/)
 * [Alison Barrett's VVV Site Wizard](https://github.com/aliso/vvv-site-wizard)
 * [WordPress Code Reference](https://github.com/keesiemeijer/wp-reference)
+* [WordPress Meta Environment](https://github.com/iandunn/wordpress-meta-environment)
