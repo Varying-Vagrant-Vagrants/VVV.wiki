@@ -102,7 +102,7 @@ things.example.dev
 ```
 
 # Examples of VVV auto site setups
-
+* [VV, a powerful site wizard] (https://github.com/bradp/vv)
 * [Demo using WP CLI](https://github.com/simonwheatley/vvv-demo-1)
 * [Demo using Composer](https://github.com/simonwheatley/vvv-demo-2)
 * [Demo using WP CLI and SVN](https://github.com/simonwheatley/vvv-demo-3)
