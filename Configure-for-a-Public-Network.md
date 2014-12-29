@@ -1,7 +1,7 @@
 I'm going to be brief and will just share the configurations that work for me as well as some other helpful hints.
 
 ## Configuration
-Really the only change needed is to go to the Vagrantfile and change the `config.vm.network` from "private_network" to "public_network" and also specify the network adaptor to use. Here is my configuration:
+Really the only change needed is to go to the `vagrantfile` and change the `config.vm.network` from "private_network" to "public_network" and also specify the network adaptor to use. Here is my configuration:
 
 `config.vm.network "public_network", :bridge => 'en1: Wi-Fi (AirPort)'`
 
