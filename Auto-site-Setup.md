@@ -55,7 +55,7 @@ echo "WordPress trunk site now installed";
 
 # Nginx config
 
-In order to have a site served from VVV's Nginx, you will need a config file called `vvv-nginx.conf`. Any file called `vvv-nginx.conf` will be automatically moved included in the VVV Nginx config when VVV is provisioned. VVV takes care of clearing up after itself, and effectively removes this file from the Nginx configuration when the site is removed.
+In order to have a site served from VVV's Nginx, you will need a config file called `vvv-nginx.conf`. VVV will find any file named `vvv-nginx.conf` up to 5 folders deep inside the `www` directory and copy it to the VVV Nginx config directory when VVV is provisioned. VVV takes care of clearing up after itself, and effectively removes this file from the Nginx configuration when the site is removed.
 
 Your Nginx config file might look similar to this:
 
