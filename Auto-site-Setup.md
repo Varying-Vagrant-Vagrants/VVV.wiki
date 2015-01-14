@@ -91,7 +91,7 @@ This feature relies on you having the [Vagrant Hosts Updater plugin](https://git
 
 Very often, development sites do not use domains which are backed up by real DNS, e.g. VVV's [local.wordpress.dev](http://local.wordpress.dev/). Commonly this is achieved by editing your `/etc/hosts` file both on your host (real) machine and the Vagrant virtual machine. VVV's auto site setup has a method to automate this for you.
 
-VVV will find and run any script called `vvv-hosts` within the `www` directory, as long as it's no deeper than 5 folders deep. The file should contain space separated domains which are used for the site. You can add line comments by prefixing a `#`, as in bashscripts. Note that wildcards do not work in `vvv-hosts`. Here's an example file:
+VVV will find and run any script called `vvv-hosts` within the `www` directory, as long as it's no deeper than 5 folders deep. Reloading the virtual machine will insert the hostnames on your host machine, provisioning the virtual machine will insert the hostnames on the virtual machine. The file should contain space separated domains which are used for the site. You can add line comments by prefixing a `#`, as in bashscripts. Note that wildcards do not work in `vvv-hosts`. Here's an example file:
 
 ```
 # The main site domain
