@@ -12,8 +12,6 @@ A workaround is to use [PuTTYgen](http://www.chiark.greenend.org.uk/~sgtatham/pu
 1. Toward the bottom of the PuTTYgen dialog box, change the value in the `Number of bits in a generated key:` field to `2048`;
 1. Click on the `Save private key` button.
 
-Run "vagrant ssh-config" and make note of the User and Port being used.
-
 Then, launch PuTTY and enter the following connection information:
 
 Category | Sub-category | Field | Value
@@ -21,7 +19,8 @@ Category | Sub-category | Field | Value
 Session | | **Host Name:** | 127.0.0.1
 | | | **Port:** | 2222
 | | | **Connection type:** | SSH
-| Connection | Data | **Auto-login username:** | vagrant 
-| Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `.ppk` private key you just converted| Session | | **Saved Sessions** | vagrant (and then click the `Save` button for the `Load, save or delete a stored session` area)
+| Connection | Data | **Auto-login username:** | vagrant
+| Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `.ppk` private key you just converted
+| Session | | **Saved Sessions** | vagrant (and then click the `Save` button for the `Load, save or delete a stored session` area)
 
 Finally, click on the `Open` button, at the bottom of the PuTTY window, to log in to your Vagrant VM.
