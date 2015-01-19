@@ -2,7 +2,6 @@ The **S**ecure **Sh**ell ("SSH") protocol is all about security and Vagrant is p
 >The file is named `insecure_private_key` only because it is not very *private*, in that it is publicly available, because it ships with Vagrant. You can regain the security offered by the SSH protocol by creating your own SSH key pair and editing the [Vagrantfile](http://docs.vagrantup.com/v2/vagrantfile/ssh_settings.html), accordingly.
 
 A workaround is to use [PuTTYgen](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) (a free, open-source RSA and DSA key generation utility) to import and convert the `insecure_private_key` into PuTTY's format (a `.ppk` file). To do so, simply:
-
 1. Open the PuTTYgen utility;
 1. Click on the `Load` button;
 1. Navigate to the `...\.vagrant.d\` folder in your local machine's Home Directory; e.g.
@@ -11,6 +10,8 @@ A workaround is to use [PuTTYgen](http://www.chiark.greenend.org.uk/~sgtatham/pu
 1. Double-click on the `insecure_private_key` file;
 1. Toward the bottom of the PuTTYgen dialog box, change the value in the `Number of bits in a generated key:` field to `2048`;
 1. Click on the `Save private key` button.
+
+Run "vagrant ssh-config" and make note of the HostName, User and Port being used.
 
 Then, launch PuTTY and enter the following connection information:
 
