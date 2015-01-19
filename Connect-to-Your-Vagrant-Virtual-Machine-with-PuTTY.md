@@ -21,10 +21,7 @@ Category | Sub-category | Field | Value
 Session | | **Host Name:** | 127.0.0.1
 | | | **Port:** | 2222
 | | | **Connection type:** | SSH
-
 | Connection | Data | **Auto-login username:** | vagrant 
-
-| Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `.ppk` private key you just converted
-| Session | | **Saved Sessions** | vagrant (and then click the `Save` button for the `Load, save or delete a stored session` area)
+| Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `.ppk` private key you just converted| Session | | **Saved Sessions** | vagrant (and then click the `Save` button for the `Load, save or delete a stored session` area)
 
 Finally, click on the `Open` button, at the bottom of the PuTTY window, to log in to your Vagrant VM.
