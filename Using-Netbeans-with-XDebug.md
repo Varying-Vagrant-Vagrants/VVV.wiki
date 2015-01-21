@@ -44,7 +44,7 @@ For this tutorial I've used:
 
 ### Example 1: Testing XDebug in a Wordpress Theme
 
-1. Inside your wp-content/themes/twentyfourteen folder, select the index.php file
+1. Inside your wp-content/themes/twentyfifteen (if your current theme is twentyfifteen) folder, select the index.php file
 2. Select the `get_header()` line in the beginning of this file and add a breakpoint on it
 3. Press F11 to start debugging the project
 ![Debugging Editor - Web Waiting](https://cloud.githubusercontent.com/assets/2679036/3595876/520c65c4-0cbc-11e4-80a4-2e574866ccc9.png)
