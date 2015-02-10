@@ -54,7 +54,13 @@ For this tutorial I've used:
 
 ### Example 2: Testing XDebug in PHPUnit test
 
-1. Open the following test file in the editor: /tests/phpunit/includes/bootstrap.php
+<b>Note:</b> In order to Debug phpunit tests, you have to modify the file /tests/phpunit/includes/bootstrap.php
+Change the line:
+`system(WP_PHP_BINARY . ' ' . escapeshellarg( dirname( __FILE__ ) . '/install.php' ) . ' ' . escapeshellarg( $config_file_path ) . ' ' . $multisite );`
+to 
+`system('XDEBUG_CONFIG="remote_enable=Off" ' . WP_PHP_BINARY . ' ' . escapeshellarg( dirname( __FILE__ ) . '/install.php' ) . ' ' . escapeshellarg( $config_file_path ) . ' ' . $multisite );`
+
+1. Open the following test file in the editor: tests/phpunit/includes/bootstrap.php
 2. Add a breakpoint in the following line: `require_once $config_file_path;`
 3. In the terminal, inside your Vagrant directory, ssh into the Vagrant machine  `vagrant ssh`
 4. Change your current directory to the wordpress version you are working on `cd /srv/www/wordpress-develop/`
