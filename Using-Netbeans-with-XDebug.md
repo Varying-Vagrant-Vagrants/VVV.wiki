@@ -54,7 +54,7 @@ For this tutorial I've used:
 
 ### Example 2: Testing XDebug in PHPUnit test
 
-<b>Note:</b> In order to Debug phpunit tests, you have to modify the file /tests/phpunit/includes/bootstrap.php
+<b>Note:</b> In order to Debug phpunit tests, you have to modify the file /tests/phpunit/includes/bootstrap.php ([Thank you, KajMagnus](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Code-Debugging) )
 
 Change the line:
 
