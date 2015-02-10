@@ -55,7 +55,9 @@ For this tutorial I've used:
 ### Example 2: Testing XDebug in PHPUnit test
 
 <b>Note:</b> In order to Debug phpunit tests, you have to modify the file /tests/phpunit/includes/bootstrap.php
+
 Change the line:
+
 ```php 
 system(WP_PHP_BINARY . ' ' . escapeshellarg( dirname( __FILE__ ) . '/install.php' ) . ' ' . escapeshellarg( $config_file_path ) . ' ' . $multisite );
 ```
