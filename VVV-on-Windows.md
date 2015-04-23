@@ -13,6 +13,12 @@
 4. Continue with (4.) of [The First Vagrant Up](https://github.com/Varying-Vagrant-Vagrants/VVV#the-first-vagrant-up) (to be extended)
 
 ## Tools
-- [Vagrant Manager for Windows](http://vagrantmanager.com/windows/)
-  - [Current Releases](https://github.com/lanayotech/vagrant-manager-windows/releases)
+##### [Vagrant Manager for Windows](http://vagrantmanager.com/windows/)
+  - [Current Release](https://github.com/lanayotech/vagrant-manager-windows/releases)
   - Chocolatey CMD/PS: `cinst vagrant-manager -y`
+
+--
+##### [WinSCP](http://winscp.net/)
+Easy access to the file system of your VM. Also provides [PuTTY, PuTTYgen and Pageant](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) executables.
+
+- Chocolatey CMD/PS: `cinst winscp -y` (also installs language files for the system language, if possible)
