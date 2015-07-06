@@ -26,4 +26,5 @@ The reason a direct connection option was created was to allow PHPStorm 6 to be 
 4.  For Password, use "external"
 5.  Database and Port should be left as blank or default.  
 
-That's it!  You should be able to connect to the MySQL database now.  
+That's it!  You should be able to connect to the MySQL database now.
+![Screenshot of connecting via Sequel Pro](http://joshpress.net/jp-content/uploads/2015/07/vvv-sequel-pro.png)  
