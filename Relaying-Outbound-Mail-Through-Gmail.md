@@ -1,5 +1,7 @@
 By default many receiving mail servers will reject messages sent from a VVV vhost because the sending domain is not a valid FQDN. Relaying outbound messages through Gmail solves that problem, and can also help avoid the message mistakenly being flagged as spam.
 
+Note: MailCatcher is configured in VVV and can be accessed at http://vvv.dev:1080/
+
 1. `sudo nano /etc/postfix/main.cf` and replace the `relayhost = ` line with these:
     
     > relayhost = [smtp.gmail.com]:587  
