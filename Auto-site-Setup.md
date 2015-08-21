@@ -111,3 +111,4 @@ things.example.dev
 * [Alison Barrett's VVV Site Wizard](https://github.com/aliso/vvv-site-wizard)
 * [WordPress Code Reference](https://github.com/keesiemeijer/wp-reference)
 * [WordPress Meta Environment](https://github.com/iandunn/wordpress-meta-environment)
+* [WP Nostalgia](https://github.com/keesiemeijer/wp-nostalgia)
