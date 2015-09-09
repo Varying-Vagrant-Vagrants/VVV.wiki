@@ -76,3 +76,7 @@ to
 6. In the terminal, run `phpunit tests/phpunit/tests/theme`
 7. Your editor screen should look like this:
 ![Debugging Editor - PHPUnit](https://cloud.githubusercontent.com/assets/2679036/3595867/46122b50-0cbc-11e4-892f-2a6f566534f7.png)
+
+Gotchas:
+1. If you follow the above and have trouble getting it to work, verify the Vagrant machine is using the right IP address to communicate with the host machine. Specifically, in the Vagrant machine, in `/etc/php5/fpm/conf.d/20-xdebug.ini` check that the setting `xdebug.remote_host` points to the host machine's IP address, usually "10.0.2.2". When you first ssh into the Vagrant machine it says where you are accessing from, or you can use `netstat -r`
+
