@@ -17,6 +17,8 @@ Note that you can have your `vvv-init.sh` create the Nginx configuration require
 Here's an example of a simple `vvv-init.sh` script which just checks out WordPress trunk SVN:
 
 ```bash
+#!/bin/bash
+
 # Init script for WordPress trunk site
 
 echo "Commencing WordPress trunk Setup"
