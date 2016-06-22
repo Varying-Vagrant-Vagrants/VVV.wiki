@@ -20,11 +20,18 @@ This should be all you need to connect through an SSH Tunnel
 # Direct Connection
 The reason a direct connection option was created was to allow PHPStorm 6 to be able to connect to the Vagrant MySQL.  Carl Danley may be documenting this in the near future.  The direct connection is easier than the MySQL tunnel, but I often use the MySQL tunnel in production, so for me, I use the same method in Vagrant.  Here are the steps:
 
-1.  This is the "Standard" connection option in Sequel Pro - it is usually the default connection option when  a new connection is created.  
+1.  In Sequel Pro use "Standard Connection" - it is usually the default connection option when  a new connection is created.  In phpStorm's database connection settings, use the "General" tab.
 2.  For Host, use local.wordpress.dev if this is what you used in your hosts file.  You can also use 192.168.50.4, but I prefer to use the domain name in case the IP changes.  
 3.  For Username, use "external"
 4.  For Password, use "external"
-5.  Database and Port should be left as blank or default.  
+5.  Database and Port should be left as blank or default.  If needed use port 3306.
 
 That's it!  You should be able to connect to the MySQL database now.
-![Screenshot of connecting via Sequel Pro](http://joshpress.net/jp-content/uploads/2015/07/vvv-sequel-pro.png)  
+
+Settings in Sequel Pro:
+![Screenshot of connecting via Sequel Pro](http://joshpress.net/jp-content/uploads/2015/07/vvv-sequel-pro.png) 
+
+Settings in phpStorm:
+![Screenshot of connecting via phpStorm](http://joshpress.net/wp-content/uploads/2016/06/mysql-phpstorm.png) 
+
+ 
