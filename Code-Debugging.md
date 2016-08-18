@@ -58,7 +58,8 @@ Because VVV uses mapped folders, the `www` directory _as it appears to PHP_ is i
 * [Path mappings in Netbeans](https://blogs.oracle.com/netbeansphp/entry/path_mapping_in_php_debugger)
 * [Path mappings in Eclipse](http://www.eclipse.org/pdt/help/html/path_mapping.htm)
 * [Path mappings in MacGDBp](http://www.bluestatic.org/software/macgdbp/help.php#remote-paths)
-* [Path mappings in SublimeText 3 for SublimeTextXdebug] (https://gist.github.com/CamdenSegal/0f975cbf5131edc14c80)
+* [Path mappings in SublimeText 3 for SublimeTextXdebug](https://gist.github.com/CamdenSegal/0f975cbf5131edc14c80)
+* [Path mappings in Vdebug](https://github.com/joonty/vdebug/blob/master/doc/Vdebug.txt#L1046)
 
 Note: The above links are the result of searching, the only one that has been verified accurate is PHPStorm. Unfortunately, it's also the most confusing. Pull requests with more detailed walkthroughs are welcome.
 
