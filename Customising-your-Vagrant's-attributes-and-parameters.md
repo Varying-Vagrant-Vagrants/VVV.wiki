@@ -16,3 +16,5 @@ end
 ```
 
 The `Customfile` is ignored by Git.
+
+After adding or modifying your `Customfile`, you will of course need to run `vagrant halt` if Vagrant is running and then run `vagrant up`, before the changes will take effect.
