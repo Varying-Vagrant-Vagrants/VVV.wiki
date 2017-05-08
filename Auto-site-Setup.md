@@ -114,3 +114,4 @@ things.example.dev
 * [WordPress Code Reference](https://github.com/keesiemeijer/wp-reference)
 * [WordPress Meta Environment](https://github.com/iandunn/wordpress-meta-environment)
 * [WP Nostalgia](https://github.com/keesiemeijer/wp-nostalgia)
+* [VVV Base](https://github.com/JPry/vvv-base) (compatible with VVV 2)
