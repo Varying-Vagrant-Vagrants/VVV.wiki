@@ -104,7 +104,7 @@ things.example.dev
 ```
 
 # Examples of VVV auto site setups
-* [VV, a powerful site wizard](https://github.com/bradp/vv)
+* [VV, a powerful site wizard](https://github.com/bradp/vv) (Doesn't yet support VVV 2, check [this issue](https://github.com/bradp/vv/issues/348) for updates)
 * [Demo using WP CLI](https://github.com/simonwheatley/vvv-demo-1)
 * [Demo using Composer](https://github.com/simonwheatley/vvv-demo-2)
 * [Demo using WP CLI and SVN](https://github.com/simonwheatley/vvv-demo-3)
