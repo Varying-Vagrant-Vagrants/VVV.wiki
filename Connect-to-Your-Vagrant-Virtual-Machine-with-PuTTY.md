@@ -22,7 +22,7 @@ Session | | **Host Name:** | $HOSTNAME
 | | | **Port:** | $PORT
 | | | **Connection type:** | SSH
 | Connection | Data | **Auto-login username:** | $USERNAME
-| Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `.ppk` private key you just converted
+| Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `$NEW.ppk` private key you just converted
 | Session | | **Saved Sessions** | vagrant (and then click the `Save` button for the `Load, save or delete a stored session` area)
 
 Finally, click on the `Open` button, at the bottom of the PuTTY window, to log in to your Vagrant VM.
