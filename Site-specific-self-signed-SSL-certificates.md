@@ -8,21 +8,21 @@ These instructions assume you are comfortable with:
 
 ## Step 1: Generate a key and certificate
 
-First generate the key, use the command below (replacing `example.com` with your development site domain):
+We can create a self-signed cert using the OpenSSL plugin, which is already installed as part of the VVV provisioning script.  The `openssl` command is available using `vagrant ssh`
+
+Navigate to the install directory (ex: ```cd /srv/www/example.dev```), create an ssl directory (ex: ```mkdir ssl```).
+
+Use the command below (replacing `example.dev` with your development site domain):
 
 ```bash
-openssl genrsa -out example.com.key 2048
+openssl req -newkey rsa:2048 -x509 -nodes -keyout example.dev.key -new -out example.dev.cert -subj /CN=example.dev -reqexts SAN -extensions SAN -config <(cat /etc/ssl/openssl.cnf <(printf '[SAN]\nsubjectAltName=DNS:example.dev')) -sha256 -days 3650
 ```
 
-Then create a certificate using that key, for that domain, using this command below (again, replacing `example.com` with your development site domain):
-
-```bash
-openssl req -new -x509 -key example.com.key -out example.com.cert -days 3650 -subj /CN=example.com
-```
+This will generate example.dev.key and example.dev.cert
 
 ## Step 2: Use the cert and key in your site config
 
-In your auto-site setup folder, next to `vvv-nginx.conf`, create a directory called `ssl`. Copy the `key` and `cert` file into the `ssl` folder.
+In your auto-site setup folder, next to `vvv-nginx.conf`, create a directory called `ssl` if you haven't already in the previous step. Copy the `key` and `cert` file into the `ssl` folder.
 
 Edit your `vvv-nginx.conf` file, and add in these SSL configuration lines (again, replacing `example.com` with your development site domain):
 
@@ -51,10 +51,12 @@ server {
     include			/etc/nginx/nginx-wp-common.conf;
 
     ssl    on;
-    ssl_certificate    {vvv_path_to_folder}/ssl/example.com.cert;
-    ssl_certificate_key    {vvv_path_to_folder}/ssl/example.com.key;
+    ssl_certificate    {vvv_path_to_folder}/ssl/example.dev.cert;
+    ssl_certificate_key    {vvv_path_to_folder}/ssl/example.dev.key;
 }
 ```
+
+Once the file has been edited, you may need to either restart nginx, or reprovision the VM in order for nginx to recognize and install your ssl cert.
 
 ## Step 3: Accept the certificate on your host machine
 
@@ -64,7 +66,7 @@ server {
 2. Drag and drop the `cert` file into the application window
 3. Select "Always Trust" in the dialog box which appears
 
-You should see a certificate with the name `example.com`, under the "Certificates" category.
+You should see a certificate with the name `example.dev`, under the "Certificates" category.
 
 You may need to restart your browser to see this change take effect.
 
