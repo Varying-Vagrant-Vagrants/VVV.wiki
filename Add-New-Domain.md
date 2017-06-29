@@ -1,5 +1,6 @@
 # Add a New Domain for WordPress Development
 
+## VVV 2
 **Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation on how to add sites, [https://varyingvagrantvagrants.org/docs/en-US/adding-a-new-site/see here](https://varyingvagrantvagrants.org/docs/en-US/adding-a-new-site/)
 
 ***
