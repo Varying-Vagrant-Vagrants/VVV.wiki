@@ -1,5 +1,7 @@
 # Add a New Domain for WordPress Development
 
+**Note:** These are old instructions for VVV 1, for the latest documentation on how to add sites, https://varyingvagrantvagrants.org/docs/en-US/adding-a-new-site/see here](https://varyingvagrantvagrants.org/docs/en-US/adding-a-new-site/)
+
 ## Your Files
 
 The files for your new domain should be located somewhere in `{vvv-dir}/www/` for them to be accessible via Nginx on the virtual machine. By default you'll see that directories for a stable WordPress installation&mdash; `{vvv-dir}/www/wordpress-default/` &mdash;and a trunk WordPress installation&mdash; `{vvv-dir}/www/wordpress-trunk/` &mdash;are included. If you would like your own WordPress installation, you should mimic this.
