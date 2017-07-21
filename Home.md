@@ -2,7 +2,7 @@ Welcome to the Varying Vagrant Vagrants Wiki!
 
 ## VVV 2
 
-A lot of these docs are written with VVV v1 in mind, and are replaced by the shiny markdown files in the `docs` subfolder that get published to [https://varyingvagrantvagrants.com](https://varyingvagrantvagrants.com). You can also find them as markdown files in the `docs` subfolder
+A lot of these docs are written with VVV v1 in mind, and are replaced by the shiny markdown files in the `docs` subfolder that get published to [https://varyingvagrantvagrants.org](https://varyingvagrantvagrants.org). You can also find them as markdown files in the `docs` subfolder
 
 ***
 
