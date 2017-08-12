@@ -10,7 +10,7 @@ $PORT
 $LOGINNAME
 2. Open the PuTTYgen utility;
 3. Click on the `Load` button;
-4. open the Identityfile
+4. open the Identityfile (it doesn't have an extension and that's fine with PuTTYgen)
 5. Toward the bottom of the PuTTYgen dialog box, change the value in the `Number of bits in a generated key:` field to `2048`, RSA is fine
 6. Save the file (use a $NEW name and the .ppk extension).
 
