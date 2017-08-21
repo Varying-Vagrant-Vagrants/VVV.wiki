@@ -21,7 +21,7 @@ Category | Sub-category | Field | Value
 Session | | **Host Name:** | $HOSTNAME
 | | | **Port:** | $PORT
 | | | **Connection type:** | SSH
-| Connection | Data | **Auto-login username:** | $USERNAME
+| Connection | Data | **Auto-login username:** | $LOGINNAME
 | Connection/SSH | Auth | **Private key file for authentication:** | Click on the `Browse` button and find the `$NEW.ppk` private key you just converted
 | Session | | **Saved Sessions** | vagrant (and then click the `Save` button for the `Load, save or delete a stored session` area)
 
