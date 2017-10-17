@@ -63,12 +63,14 @@ Once the file has been edited, you may need to either restart nginx, or reprovis
 ### OS X Instructions
 
 1. Open the "Keychain Access" application, in Finder > Applications > Utilities
-2. Drag and drop the `cert` file into the application window
-3. Select "Always Trust" in the dialog box which appears
+2. Unlock the access to the keychain by clicking on the big lock icon
+3. Select the System keychains and drag and drop the `cert` file into the application window
+4. Select "Always Trust" in the dialog box which appears
+5. If the dialog doesn't appear, open the created certificate, click on the 'Trust' title, and set the 'When using this certificate' to 'Always Trust'
 
 You should see a certificate with the name `example.dev`, under the "Certificates" category.
 
-You may need to restart your browser to see this change take effect.
+You need to restart your browser to see this change take effect.
 
 ### Windows Instructions
 
