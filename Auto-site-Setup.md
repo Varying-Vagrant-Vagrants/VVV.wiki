@@ -1,3 +1,8 @@
+## VVV 2
+**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation on how to add sites, [see here](https://varyingvagrantvagrants.org/docs/en-US/adding-a-new-site/)
+
+***
+
 VVV has a method by which sites can be setup during provisioning, so you can automate site setups within the VVV development environment. There are three elements to VVV's auto site setup:
 
 * Running a script you provide to do some setup tasks, like loading data, installing WordPress, checking out code from version control, etc
