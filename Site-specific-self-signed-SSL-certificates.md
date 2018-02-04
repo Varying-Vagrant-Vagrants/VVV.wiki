@@ -57,7 +57,7 @@ server {
 
     ssl    on;
     ssl_certificate    {vvv_path_to_folder}/ssl/example.test.cert;
-    ssl_certificate_key    {vvv_path_to_folder}/ssl/example.dev.key;
+    ssl_certificate_key    {vvv_path_to_folder}/ssl/example.test.key;
 }
 ```
 
