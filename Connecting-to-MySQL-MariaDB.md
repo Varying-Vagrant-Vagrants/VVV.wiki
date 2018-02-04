@@ -1,3 +1,8 @@
+## VVV 2
+**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/)
+
+***
+
 There are two good methods of connecting to Vagrant, an SSH tunnel or a direct connection on port 3306.  These are the 2 main ways to connect to any WordPress database (MySQL or MariaDB) and covered here.  
 
 As an alternative you may also use PHPMyAdmin via [http://vvv.test/database-admin/](http://vvv.test/database-admin/) (access phpadmin's interface through the above URL and then enter `root` as the user name and password). 
