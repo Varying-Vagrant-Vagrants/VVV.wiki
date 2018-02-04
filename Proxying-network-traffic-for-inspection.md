@@ -1,3 +1,8 @@
+## VVV 2
+**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/)
+
+***
+
 Sometimes you want to see exactly what HTTP traffic is going from your Vagrant to the wider internet. In this example I'm using [Charles](http://www.charlesproxy.com/), but I think the general principles should apply to any debugging proxy. Some of the steps are WordPress specific and some are Vagrant related.
 
 ## Get WordPress to proxy traffic through your debugging proxy
