@@ -1,3 +1,8 @@
+## VVV 2
+**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/)
+
+***
+
 This tutorial is an extension and it's based on this tutorial [here](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Code-Debugging). Feel free to modify and add any relevant information :)
 
 For this tutorial I've used:
@@ -22,7 +27,7 @@ For this tutorial I've used:
 ![PHP Project with Existing Source dialogue](https://cloud.githubusercontent.com/assets/2679036/3595887/710ec728-0cbc-11e4-9124-516c8f43887c.png)
 3. Inside the "Run Configuration" dialogue:
     *    **Run as:** Local Web Site (running on local web server)
-    *    **Project URL:** http://src.wordpress-develop.dev
+    *    **Project URL:** http://src.wordpress-develop.test
 ![Run Configuration](https://cloud.githubusercontent.com/assets/2679036/3595885/6c4eec9a-0cbc-11e4-8c05-949112fffbbd.png)
 4. Click on Finish
 5. Inside the Projects Tab, right click your project and click on Properties
@@ -48,7 +53,7 @@ For this tutorial I've used:
 2. Select the `get_header()` line in the beginning of this file and add a breakpoint on it
 3. Press F11 to start debugging the project
 ![Debugging Editor - Web Waiting](https://cloud.githubusercontent.com/assets/2679036/3595876/520c65c4-0cbc-11e4-80a4-2e574866ccc9.png)
-4. In your browser, access http://src.wordpress-develop.dev/. Your editor screen should look like this:
+4. In your browser, access http://src.wordpress-develop.test/. Your editor screen should look like this:
 ![Debugging Editor - Web Running](https://cloud.githubusercontent.com/assets/2679036/3595870/4ac06568-0cbc-11e4-8316-c3ab798fe986.png)
 
 
