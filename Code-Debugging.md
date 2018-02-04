@@ -81,8 +81,8 @@ Cachegrind files can be evaluated by a few external programs, but we've built in
 If you have a default VVV box installed per the instructions
 
 1. If xDebug isn't turned on (or you aren't sure), follow the instructions above
-2. Visit [http://local.wordpress-trunk.dev/?XDEBUG_PROFILE](http://local.wordpress-trunk.dev/?XDEBUG_PROFILE). This will generate a cachegrind file in /tmp
-3. Go to Webgrind at [http://192.168.50.4/webgrind](http://192.168.50.4/webgrind/)
+2. Visit [http://local.wordpress-trunk.test/?XDEBUG_PROFILE](http://local.wordpress-trunk.test/?XDEBUG_PROFILE). This will generate a cachegrind file in /tmp
+3. Go to Webgrind at [http://vvv.test/webgrind](http://vvv.test/webgrind/)
 4. Click "update" in the upper right. The Auto (newest) drop down will allow you to select from older cachegrind files.
 
 ### Interpreting a cachegrind file
