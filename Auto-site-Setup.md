@@ -45,7 +45,7 @@ then
 	# Use WP CLI to create a `wp-config.php` file
 	wp core config --dbname="wordpress_trunk_auto" --dbuser=wp --dbpass=wp --dbhost="localhost" --allow-root
 	# Use WP CLI to install WordPress
-	wp core install --url=wordpress-trunk-auto.dev --title="WordPress Trunk Auto" --admin_user=admin --admin_password=password --admin_email=demo@example.com --allow-root
+	wp core install --url=wordpress-trunk-auto.test --title="WordPress Trunk Auto" --admin_user=admin --admin_password=password --admin_email=demo@example.com --allow-root
 	# Change folder to the parent folder of `htdocs`
 	cd ..
 else
@@ -96,16 +96,16 @@ server {
 
 This feature relies on you having the [Vagrant Hosts Updater plugin](https://github.com/cogitatio/vagrant-hostsupdater) installed. It is not essential.
 
-Very often, development sites do not use domains which are backed up by real DNS, e.g. VVV's [local.wordpress.dev](http://local.wordpress.dev/). Commonly this is achieved by editing your `/etc/hosts` file both on your host (real) machine and the Vagrant virtual machine. VVV's auto site setup has a method to automate this for you.
+Very often, development sites do not use domains which are backed up by real DNS, e.g. VVV's [local.wordpress.test](http://local.wordpress.test/). Commonly this is achieved by editing your `/etc/hosts` file both on your host (real) machine and the Vagrant virtual machine. VVV's auto site setup has a method to automate this for you.
 
 VVV will find and run any script called `vvv-hosts` within the `www` directory, as long as it's no deeper than 5 folders deep. Reloading the virtual machine will insert the hostnames on your host machine, provisioning the virtual machine will insert the hostnames on the virtual machine. The file should contain space separated domains which are used for the site. You can add line comments by prefixing a `#`, as in bashscripts. Note that wildcards do not work in `vvv-hosts`. Here's an example file:
 
 ```
 # The main site domain
-example.dev
+example.test
 # Some subdomains
-stuff.example.dev
-things.example.dev
+stuff.example.test
+things.example.test
 ```
 
 # Examples of VVV auto site setups
