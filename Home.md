@@ -2,7 +2,9 @@ Welcome to the Varying Vagrant Vagrants Wiki!
 
 ## VVV 2
 
-A lot of these docs are written with VVV v1 in mind, and are replaced by the shiny markdown files in the `docs` subfolder that get published to [https://varyingvagrantvagrants.org](https://varyingvagrantvagrants.org). You can also find them as markdown files in the `docs` subfolder
+**The wiki docs are written with VVV v1 in mind, and are replaced by the new docs over at [https://varyingvagrantvagrants.org](https://varyingvagrantvagrants.org)**. You can also find them as markdown files over at [https://github.com/Varying-Vagrant-Vagrants/varyingvagrantvagrants.org](https://github.com/Varying-Vagrant-Vagrants/varyingvagrantvagrants.org)
+
+Not everything here will work, some may partially work, some are replaced by official features, the wiki is kept for historical reasons
 
 ***
 
