@@ -1,3 +1,8 @@
+## VVV 2
+**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/)
+
+***
+
 If you are using [auto site setup](https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Auto-site-Setup), you can bypass the warning messages thrown up by your browser about self-signed certificates and non-matching domains. This will only work for your own machines, as you need to import the site certificate into your keychain.
 
 These instructions assume you are comfortable with:
@@ -10,15 +15,15 @@ These instructions assume you are comfortable with:
 
 We can create a self-signed cert using the OpenSSL plugin, which is already installed as part of the VVV provisioning script.  The `openssl` command is available using `vagrant ssh`
 
-Navigate to the install directory (ex: ```cd /srv/www/example.dev```), create an ssl directory (ex: ```mkdir ssl```).
+Navigate to the install directory (ex: ```cd /srv/www/example.test```), create an ssl directory (ex: ```mkdir ssl```).
 
-Use the command below (replacing `example.dev` with your development site domain):
+Use the command below (replacing `example.test` with your development site domain):
 
 ```bash
-openssl req -newkey rsa:2048 -x509 -nodes -keyout example.dev.key -new -out example.dev.cert -subj /CN=example.dev -reqexts SAN -extensions SAN -config <(cat /etc/ssl/openssl.cnf <(printf '[SAN]\nsubjectAltName=DNS:example.dev')) -sha256 -days 3650
+openssl req -newkey rsa:2048 -x509 -nodes -keyout example.test.key -new -out example.test.cert -subj /CN=example.test -reqexts SAN -extensions SAN -config <(cat /etc/ssl/openssl.cnf <(printf '[SAN]\nsubjectAltName=DNS:example.test')) -sha256 -days 3650
 ```
 
-This will generate example.dev.key and example.dev.cert
+This will generate example.test.key and example.test.cert
 
 ## Step 2: Use the cert and key in your site config
 
@@ -38,7 +43,7 @@ The resultant file will look a bit like this:
 server {
     listen			80;
     listen			443 ssl;
-    server_name		tab.dev *.tab.dev;
+    server_name		example.test *.example.test;
 
     # The {vvv_path_to_folder} token gets replaced 
     # with the folder containing this, e.g. if this
@@ -51,7 +56,7 @@ server {
     include			/etc/nginx/nginx-wp-common.conf;
 
     ssl    on;
-    ssl_certificate    {vvv_path_to_folder}/ssl/example.dev.cert;
+    ssl_certificate    {vvv_path_to_folder}/ssl/example.test.cert;
     ssl_certificate_key    {vvv_path_to_folder}/ssl/example.dev.key;
 }
 ```
@@ -68,7 +73,7 @@ Once the file has been edited, you may need to either restart nginx, or reprovis
 4. Select "Always Trust" in the dialog box which appears
 5. If the dialog doesn't appear, open the created certificate, click on the 'Trust' title, and set the 'When using this certificate' to 'Always Trust'
 
-You should see a certificate with the name `example.dev`, under the "Certificates" category.
+You should see a certificate with the name `example.test`, under the "Certificates" category.
 
 You need to restart your browser to see this change take effect.
 
