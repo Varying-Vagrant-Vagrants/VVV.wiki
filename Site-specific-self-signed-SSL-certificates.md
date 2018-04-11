@@ -1,5 +1,5 @@
 ## VVV 2
-**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/)
+**Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/docs/en-US/references/https/)
 
 ***
 
