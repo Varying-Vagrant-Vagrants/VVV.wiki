@@ -1,4 +1,6 @@
-## VVV 2
-**Note:** This wiki holds old instructions written for VVV 1.
+| ⚠️ **Our Docs Have Moved!** |
+|:------------- |
+| These are old instructions for VVV v1.x, and might not work in VVV 2+.|
+| [🔗 Visit the VVV site for the latest documentation](https://varyingvagrantvagrants.org/)      |
 
-[For VVV 2 users and up to date documentation visit https://varyingvagrantvagrants.org/](https://varyingvagrantvagrants.org/)
+---
