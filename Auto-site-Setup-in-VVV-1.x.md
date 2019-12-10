@@ -1,7 +1,9 @@
-## VVV 2
+# VVV 2
 **Note:** These are old instructions for VVV 1, and will not work in VVV 2+. For the latest documentation [see here](https://varyingvagrantvagrants.org/)
 
 ***
+
+# Auto site Setup in VVV 1.x
 
 VVV has a method by which sites can be setup during provisioning, so you can automate site setups within the VVV development environment. There are three elements to VVV's auto site setup:
 
